@@ -60,9 +60,10 @@ flowchart LR
 
 | Project | Architecture & Stack | Highlights |
 | :--- | :--- | :--- |
-| [**AtlasLens**](https://github.com/HaiderSalim/AtlasLens) | `TypeScript` · `React 19` · `Expo Router` · `Zustand` · `Supabase` · `Maestro` | Cross-platform relocation & cost-of-living analytics app with typed multi-step intake stores, PostgreSQL persistence, multi-currency modeling, and 5 automated E2E test suites on Linux. |
-| **Tech Job Aggregator & NLP Engine** *(Packaging for Open Source)* | `Python` · `REST/RSS` · `scikit-learn` · `Playwright` · `Linux CLI` | 2,300+ line modular ingestion pipeline indexing global & Tokyo engineering boards with TF-IDF cosine-similarity ranking and automated system verification tests. |
-| [**FYP-TraffiQuest**](https://github.com/HaiderSalim/FYP-TraffiQuest) | `React Native` · `REST APIs` · `SQL` · `C#` | Full-stack gamified road-safety platform with user authentication, relational analytics schemas, interactive simulations, and real-time progress tracking. |
+| [**NimbusOps**](https://github.com/HaiderSalim/NimbusOps) | `AWS` · `Terraform` · `Docker` · `Caddy` · `Python` · `TypeScript` · `GitHub Actions` | Cloud-native microservice & AWS Infrastructure-as-Code reference stack pairing FastAPI and React/TypeScript with multi-stage Docker containers, Caddy reverse proxy, modular Terraform (`VPC, ECS Fargate, ALB, S3`), and automated CI/CD gates. |
+| [**JobPulse**](https://github.com/HaiderSalim/JobPulse) | `Python` · `Docker` · `GitHub Actions` · `scikit-learn` · `Linux CLI` | Containerized 2,300+ line ingestion pipeline indexing global & Tokyo engineering boards with TF-IDF cosine-similarity ranking, multi-protocol scrapers, and automated CI verification. |
+| [**AtlasLens**](https://github.com/HaiderSalim/AtlasLens) | `TypeScript` · `React 19` · `Expo Router` · `Zustand` · `Supabase` · `Maestro` | Cross-platform relocation & cost-of-living analytics app with offline-first state hydration, PostgreSQL cloud sync, multi-currency modeling, and 5 automated E2E test suites on Linux. |
+| [**FYP-TraffiQuest**](https://github.com/HaiderSalim/FYP-TraffiQuest) | `React Native` · `REST APIs` · `SQL` · `C#` | Full-stack gamified road-safety simulation platform with user authentication, relational analytics schemas, interactive scenarios, and progress tracking. |
 
 ---
 
