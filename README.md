@@ -2,15 +2,16 @@
 
 ### Cloud, DevOps & Systems Architecture Engineer · Python & TypeScript Builder
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-haidersalim.netlify.app-3B82F6?style=flat-square&logo=netlify&logoColor=white)](https://haidersalim.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Haider_Salim-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/haider-salim-775924258/)
 [![Email](https://img.shields.io/badge/Email-haidersalimkhawaja%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:haidersalimkhawaja@gmail.com)
-[![Location](https://img.shields.io/badge/Location-Lahore%2C_Pakistan_(Targeting_Tokyo%2C_JP)-1E293B?style=flat-square)](https://github.com/HaiderSalim)
+[![Availability](https://img.shields.io/badge/Open_to-Global_Remote_%26_Relocation-1E293B?style=flat-square)](https://haidersalim.netlify.app/)
 
 I design, build, and troubleshoot cloud-integrated backend services, automated **CI/CD** pipelines on **Linux**, and typed full-stack applications. Currently working as a **Software / Support Consultant at New Elevation**, where I operate across **AWS**, **Jenkins**, **Apache Kafka / Flink**, and enterprise relational databases for international clients.
 
-- **Current Engineering Focus:** Cloud-native infrastructure, containerized microservices, Infrastructure as Code, and resilient backend/full-stack architectures in **Python** and **TypeScript**.
+- **Current Engineering Focus:** Cloud-native infrastructure, containerized microservices, Infrastructure as Code (**Terraform**), and resilient backend/full-stack architectures in **Python** and **TypeScript**.
 - **Production Experience:** Debugging distributed bottlenecks, managing Linux CI/CD deployments, tuning SQL/PL-SQL & caching layers, and monitoring live workloads via **AWS CloudWatch** and **Splunk Cloud**.
-- **Global Career Goal:** Actively preparing for a long-term engineering career in **Tokyo, Japan** (fluent in English; studying Japanese for **JLPT N5 in Dec 2026** and **JLPT N4/N3 in Jul 2027**).
+- **Global Collaboration & Languages:** Experienced working with international engineering teams (fluent in English; open to **remote worldwide and international relocation**). Actively learning Japanese (**JLPT N5 in Dec 2026**; targeting **JLPT N4/N3 in Jul 2027**).
 
 ---
 
@@ -61,7 +62,7 @@ flowchart LR
 | Project | Architecture & Stack | Highlights |
 | :--- | :--- | :--- |
 | [**NimbusOps**](https://github.com/HaiderSalim/NimbusOps) | `AWS` · `Terraform` · `Docker` · `Caddy` · `Python` · `TypeScript` · `GitHub Actions` | Cloud-native microservice & AWS Infrastructure-as-Code reference stack pairing FastAPI and React/TypeScript with multi-stage Docker containers, Caddy reverse proxy, modular Terraform (`VPC, ECS Fargate, ALB, S3`), and automated CI/CD gates. |
-| [**JobPulse**](https://github.com/HaiderSalim/JobPulse) | `Python` · `Docker` · `GitHub Actions` · `scikit-learn` · `Linux CLI` | Containerized 2,300+ line ingestion pipeline indexing global & Tokyo engineering boards with TF-IDF cosine-similarity ranking, multi-protocol scrapers, and automated CI verification. |
+| [**JobPulse**](https://github.com/HaiderSalim/JobPulse) | `Python` · `Docker` · `GitHub Actions` · `scikit-learn` · `Linux CLI` | Containerized 2,300+ line ingestion pipeline indexing global & international engineering boards with TF-IDF cosine-similarity ranking, multi-protocol scrapers, and automated CI verification. |
 | [**AtlasLens**](https://github.com/HaiderSalim/AtlasLens) | `TypeScript` · `React 19` · `Expo Router` · `Zustand` · `Supabase` · `Maestro` | Cross-platform relocation & cost-of-living analytics app with offline-first state hydration, PostgreSQL cloud sync, multi-currency modeling, and 5 automated E2E test suites on Linux. |
 | [**FYP-TraffiQuest**](https://github.com/HaiderSalim/FYP-TraffiQuest) | `React Native` · `REST APIs` · `SQL` · `C#` | Full-stack gamified road-safety simulation platform with user authentication, relational analytics schemas, interactive scenarios, and progress tracking. |
 
