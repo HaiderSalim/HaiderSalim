@@ -10,7 +10,7 @@
 I build, deploy, and troubleshoot cloud-integrated backend services, automated **CI/CD** pipelines on **Linux**, and typed full-stack applications. Currently working as a **Software / Support Consultant at New Elevation**, operating across **AWS**, **Jenkins**, **Apache Kafka / Flink**, and enterprise relational databases for international clients.
 
 - **Current Engineering Focus:** Cloud-native infrastructure (**AWS**, **Terraform**, **Kubernetes**), zero-root containerized microservices (**Docker**, **Caddy**), and typed backend/full-stack systems in **Python** and **TypeScript**.
-- **Production Experience:** Diagnosing distributed latency bottlenecks, managing Linux CI/CD deployments, tuning SQL/PL-SQL & caching layers, and investigating live incidents via **AWS CloudWatch** and **Splunk Cloud**.
+- **Production Experience:** Executing **7–8 weekly multi-stage Linux CI/CD deployments** (1 Production code release, 1 Production Oracle ATG BCC deployment, and 5–6 Integration builds via **Jenkins** & **Git**), tuning Oracle SQL/PL-SQL & caching layers, and diagnosing live incidents via **AWS CloudWatch** and **Splunk Cloud**.
 - **Global Collaboration & Languages:** Experienced working across international engineering teams (fluent in English; open to **remote worldwide and international relocation**). Actively learning Japanese (**JLPT N5 in Dec 2026**; targeting **JLPT N4/N3 in Jul 2027**).
 
 ---
