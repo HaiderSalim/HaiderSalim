@@ -3,7 +3,7 @@
 ### Cloud, DevOps & Systems Architecture Engineer · Python & TypeScript Builder
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-haidersalim.netlify.app-3B82F6?style=flat-square&logo=netlify&logoColor=white)](https://haidersalim.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Haider_Salim-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/haider-salim-775924258/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Haider_Salim-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/haider-salim/)
 [![Email](https://img.shields.io/badge/Email-haidersalimkhawaja%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:haidersalimkhawaja@gmail.com)
 [![Availability](https://img.shields.io/badge/Open_to-Global_Remote_%26_Relocation-1E293B?style=flat-square)](https://haidersalim.netlify.app/)
 
